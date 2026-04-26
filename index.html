@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>class1 Fashion</title>
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 40px;
+    border-bottom:1px solid #eee;
+}
+
+/* BRAND */
+.logo {
+    font-size:24px;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+/* NAVBAR */
+nav ul {
+    display:flex;
+    list-style:none;
+    gap:25px;
+    align-items:center;
+}
+
+nav ul li {
+    position:relative;
+}
+
+nav a {
+    text-decoration:none;
+    color:#000;
+    font-size:13px;
+    text-transform:uppercase;
+}
+
+/* DROPDOWN MENU */
+.dropdown {
+    position:absolute;
+    top:25px;
+    left:0;
+    background:#fff;
+    border:1px solid #eee;
+    display:none;
+    flex-direction:column;
+    min-width:150px;
+    z-index:100;
+}
+
+.dropdown a {
+    padding:10px;
+    font-size:12px;
+    white-space:nowrap;
+}
+
+.dropdown a:hover {
+    background:#f5f5f5;
+}
+
+/* SHOW ON HOVER */
+nav ul li:hover .dropdown {
+    display:flex;
+}
+
+/* SEARCH BAR (UPDATED) */
+.search-box {
+    position:relative;
+    width:260px; /* increased width */
+}
+
+.search-box input {
+    width:100%;
+    padding:10px 40px 10px 15px;
+    border:1px solid #ccc;
+    border-radius:20px; /* curved corners */
+    outline:none;
+}
+
+.search-box span {
+    position:absolute;
+    right:12px;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:14px;
+}
+
+/* HERO */
+.hero {
+    padding:20px;
+}
+
+.hero img {
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+/* PRODUCTS */
+.products {
+    padding:40px;
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.product {
+    border:1px solid #eee;
+    padding:10px;
+    text-align:center;
+}
+
+.product img {
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.product h3 {
+    margin-top:10px;
+    font-size:14px;
+}
+
+.product p {
+    font-size:13px;
+    margin-top:5px;
+}
+
+/* FOOTER */
+footer {
+    background:#111;
+    color:#fff;
+    padding:30px;
+    text-align:center;
+    margin-top:40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    header{
+        flex-wrap:wrap;
+        gap:10px;
+    }
+
+    .products{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <!-- BRAND -->
+    <div class="logo">CLASS1</div>
+
+    <!-- NAV -->
+    <nav>
+        <ul>
+            <li>
+                <a href="#">Men</a>
+                <div class="dropdown">
+                    <a href="#">Boys</a>
+                    <a href="#">T-Shirts</a>
+                    <a href="#">Jackets</a>
+                </div>
+            </li>
+
+            <li>
+                <a href="#">Women</a>
+                <div class="dropdown">
+                    <a href="#">Girls</a>
+                    <a href="#">Dresses</a>
+                    <a href="#">Tops</a>
+                </div>
+            </li>
+
+            <li>
+                <a href="#">Perfume</a>
+                <div class="dropdown">
+                    <a href="#">CK</a>
+                    <a href="#">Ralph Lauren</a>
+                    <a href="#">Swiss Arabian</a>
+                </div>
+            </li>
+
+            <li><a href="#">Cart 🛒</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- SEARCH -->
+    <div class="search-box">
+        <input type="text" placeholder="Search">
+        <span>🔍</span>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <img src="https://images.unsplash.com/photo-1520975922203-bc3b84dcb86c">
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f">
+        <h3>Black Jacket</h3>
+        <p>$59</p>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d">
+        <h3>Classic Outfit</h3>
+        <p>$75</p>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd53">
+        <h3>Urban Style</h3>
+        <p>$45</p>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+        <h3>Casual Fit</h3>
+        <p>$40</p>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b">
+        <h3>Minimal Wear</h3>
+        <p>$65</p>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d">
+        <h3>Street Look</h3>
+        <p>$55</p>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 CLASS1 — All Rights Reserved
+</footer>
+
+</body>
+</html>>
